@@ -1,5 +1,5 @@
 :HL["/dd08-home-proba/_next/static/chunks/0ntwwfvc5-aa7.css","style"]
-:HL["/dd08-home-proba/_next/static/chunks/3fjsf198melaq.css","style"]
+:HL["/dd08-home-proba/_next/static/chunks/1g117e2ouj9ie.css","style"]
 :HL["/dd08-home-proba/_next/static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/dd08-home-proba/home-corporate/brand-apple.svg","image"]
 :HL["/dd08-home-proba/home-corporate/brand-hp.svg","image"]
@@ -7,8 +7,6 @@
 :HL["/dd08-home-proba/home-corporate/brand-lenovo.svg","image"]
 :HL["/dd08-home-proba/home-corporate/brand-cisco.svg","image"]
 :HL["/dd08-home-proba/home-corporate/brand-microsoft.svg","image"]
-:HL["/dd08-home-proba/home-corporate/floor-shadow.svg","image"]
-:HL["/dd08-home-proba/home-corporate/laptop.webp","image"]
 :HL["/dd08-home-proba/home-corporate/night-band.svg","image"]
 :HL["/dd08-home-proba/home-corporate/testimonial-kildare.svg","image"]
 :HL["/dd08-home-proba/home-corporate/testimonial-bdo.svg","image"]
@@ -16,9 +14,11 @@
 :HL["/dd08-home-proba/home-corporate/avatar-1.svg","image"]
 :HL["/dd08-home-proba/home-corporate/avatar-2.svg","image"]
 :HL["/dd08-home-proba/home-corporate/avatar-3.svg","image"]
+:HL["/dd08-home-proba/home-corporate/floor-shadow.svg","image"]
+:HL["/dd08-home-proba/home-corporate/laptop.webp","image"]
 :HL["/dd08-home-proba/home-corporate/signal-core.svg","image"]
 :HL["/dd08-home-proba/home-corporate/video-poster.webp","image"]
 :HL["/dd08-home-proba/home-corporate/play-button.svg","image"]
 :HL["/dd08-home-proba/home-corporate/play-icon.svg","image"]
 1:[["children",{"s":"__PAGE__","h":128}]]
-0:{"b":"FCceu3HfCrB9TSGNc5eh0","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"Gu6UvORkjI7rhtGEO1ZQ5","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
