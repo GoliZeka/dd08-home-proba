@@ -1,5 +1,0 @@
-<svg width="460" height="460" viewBox="0 0 460 460" fill="none" xmlns="http://www.w3.org/2000/svg">
-<!-- Lifecycle pentagon (v0.10 8342:3260), corners at radius 32 like the tip of the DataDirect arrow; the corners pass through the five step dots. -->
-<path d="M248.81 6.11L437.12 142.93A32 32 0 0 1 448.74 178.70L376.82 400.07A32 32 0 0 1 346.38 422.19L113.62 422.19A32 32 0 0 1 83.18 400.07L11.26 178.70A32 32 0 0 1 22.88 142.93L211.19 6.11A32 32 0 0 1 248.81 6.11Z" stroke-width="2" stroke-linejoin="round" stroke="url(#g)"/>
-<defs><linearGradient id="g" x1="4.07" y1="230" x2="455.93" y2="230" gradientUnits="userSpaceOnUse"><stop stop-color="#B51CA6"/><stop offset="1" stop-color="#FFB700"/></linearGradient></defs>
-</svg>
